@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use INAES in your research, please cite the accompanying paper."
+type: software
+title: "INAES: Inverse design of energy-absorbing metamaterials"
+authors:
+  - family-names: Sun
+    given-names: Yiyuan
+preferred-citation:
+  type: article
+  title: "Inverse design of energy-absorbing metamaterials using an iterative neural-accelerated evolution strategy"
+  authors:
+    - family-names: Sun
+      given-names: Yiyuan
+    - family-names: Na
+      given-names: Kyungmi
+    - family-names: Koh
+      given-names: Ethan
+    - family-names: Gandhi
+      given-names: Jai
+    - family-names: Qian
+      given-names: Weiting
+    - family-names: Deng
+      given-names: Bolei
+  journal: "Extreme Mechanics Letters"
+  year: 2026
+  start: 102556
+  doi: "10.1016/j.eml.2026.102556"
