@@ -2,6 +2,14 @@
 
 Run iterative neural-accelerated evolutionary strategy (INAES) for a mechanical metamaterial at one or more nominal strain rates. The Jupyter notebook drives the complete workflow. Python trains the surrogate and searches for optimal geometries. MATLAB evaluates their stress–strain responses.
 
+## Associated publication
+
+If you use INAES in your research, please cite the accompanying paper.
+
+Yiyuan Sun, Kyungmi Na, Ethan Koh, Jai Gandhi, Weiting Qian, and Bolei Deng (2026).
+[Inverse design of energy-absorbing metamaterials using an iterative neural-accelerated evolution strategy](https://doi.org/10.1016/j.eml.2026.102556).
+*Extreme Mechanics Letters*, article 102556.
+
 ## Running locally
 
 Use Python 3.11 and a licensed local MATLAB installation. From a Python environment in this folder, run:
